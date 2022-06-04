@@ -24,9 +24,24 @@
 
 `GET /`
 
-### Add a Riff
-[In final product will ideally be a modal]
+### Auth/Users
+Users can sign up, log in, or log in as a demo user
 
-`GET /riffs/new`
+* `GET /signup`
+* `GET /login`
+* `GET /users/:userId/account`: optional feature for editing a username
 
-### 
+### Riffs
+
+* `GET /riffs`: get a list of all the riffs on the app
+* `GET /riffs/:riffId`: view a specific riff
+
+### Likes
+[Additional Feature after 2 CRUD are completed]
+
+* `GET /users/:userId/likes`: returns all the liked riffs by a specific user
+
+### Following & Feed
+[Additional Feature after 2 CRUD are completed]
+
+* `GET /users/:userId/following`: returns a list of the current users followed user's riffs
