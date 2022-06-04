@@ -1,4 +1,8 @@
-<img width="1324" alt="image" src="https://user-images.githubusercontent.com/95456194/172018602-6026d982-a664-442a-b6ea-fcf6480ca518.png">
+
+<img width="1213" alt="Screen Shot 2022-06-04 at 10 30 32 AM" src="https://user-images.githubusercontent.com/95456194/172018829-484e7735-9d4a-4f85-99ea-ebf5e6d1ca94.png">
+
+Green boxes: Additional Features (if time allows, not full CRUD)
+Purple box: Bonus Feature (if time allows)
 
 
 ```
