@@ -19,7 +19,7 @@ Welcome to the riffraff wiki!
 
 ## 2. Comments
 * Users can create new comments on existing riffs when logged in
-* Users can view all comments from all patrons while logged in
+* Users can view all comments from all users while logged in
 * Users can edit comments that they have submitted on riffs
 * Users can delete comments that they have submitted on riffs
 
