@@ -27,30 +27,27 @@ Welcome to the debonairbnb wiki!
 * Patrons can edit the estates they have uploaded to the site
 * Patrons can delete their estates from the site
 
-## 2. Critiques
-* Patrons can create new critiques on existing estates when logged in
-* Patrons can view all critiques from all patrons while logged in or while logged out
-* Patrons can edit critiques that they have submitted on estates
-* Users can delete critiques that they have submitted on estates
+## 2. Comments
+* Users can create new comments on existing riffs when logged in
+* Users can view all comments from all patrons while logged in
+* Users can edit comments that they have submitted on riffs
+* Users can delete comments that they have submitted on riffs
 
-## 3. Charters
-* Patrons can create a new charter on an available estate
-* Patrons can view their upcoming charters while logged in
-* Patrons can update their upcoming charters while logged in, if the estate is available in the requested timeframe as well.
-* Patrons can delete their upcoming charters while logged in
+## 3. Likes
+* Users can like any riff
+* Users can clearly see if they have liked a riff or not
+* Users can remove a like from a riff
 
-## 4. Estate Search
-* Patrons that are logged in or logged out can use the search functionality
-* Estates will be searchable by location keyword and date availability
-* Search results will be displayed within a Google Map viewing option
-* Search results will be able to be filtered by estate type
+## 4. Follows
+* Users can follow another user, and they will be added to their follow list
+* Users can see all their followers riffs in their feed
+* Users can remove people from their following list
 
-## 5. Bonus: Messaging:
-* A live chat will be available to communicate charter details between patrons owning and patrons requesting charter
-
-## 6. Bonus: Patron profiles
-* A public patron page has a list of their estates
-* The patron page can be viewed by logged in or logged out patrons via the estate page
+## 5. Bonus: Tags:
+* Users can add tags to a riff when creating. They will act like hashtags on instagram, where the user can create any tag they want.
+* Users can see all the tags on existing riffs
+* Users can edit the tags on an existing riff
+* Users can delete tags from riffs
 
 ## 7. Production README
 * Brief explanation of what the app is, and what it does
