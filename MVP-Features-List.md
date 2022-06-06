@@ -12,10 +12,10 @@ Welcome to the riffraff wiki!
 ## 0b. Hosting on Heroku
 
 ## 1. Riffs
-* Users can create (add) new estates to the site
-* Patrons can look through their uploaded estates to the site
-* Patrons can edit the estates they have uploaded to the site
-* Patrons can delete their estates from the site
+* Users can add new riffs to the app
+* Users can look through all uploaded riffs to the app
+* Users can edit details of the riffs they have uploaded to the app
+* User can delete their riffs from the app
 
 ## 2. Comments
 * Users can create new comments on existing riffs when logged in
