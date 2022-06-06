@@ -38,17 +38,10 @@ As a current user, logged-in user:
 * R: I want to be able to see all riffs posted by users I am following
 * D: I want to be able to unfollow a user
 
+# Tags
 
 As a current user, logged-in user:
 
-* C:
-* R:
-* U:
-* D:
-
-As a current user, logged-in user:
-
-* C:
-* R:
-* U:
-* D:
+* C: I want to be able to tag a riff, to allow for searching by the tag later
+* R: I want to be able to see all the tags on my riffs at any time
+* D: I want to be able to delete tags from my riffs
