@@ -1,16 +1,6 @@
-Welcome to the debonairbnb wiki!
+Welcome to the riffraff wiki!
 
 # Main Features:
-
-
-## Songs
-
-## Comments
-
-## Likes
-
-## Search
-
 
 ## 0a. Users: new account creation, log in/out, guest/demo login
 * Users can sign up, log in, and log out.
