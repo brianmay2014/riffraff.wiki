@@ -5,9 +5,9 @@ Welcome to the riffraff wiki!
 ## 0a. Users: new account creation, log in/out, guest/demo login
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
-* Users can't use certain features without logging in (leaving comments, like a post, follow a user).
-* Logged in users are directed to the home page.
-* Logged out users are directed to the splash page which displays the most recent riffs.
+* Users can't use certain features without logging in (leaving comments, like a post, follow a user, post a riff).
+* Logged in users are directed to the main riff page.
+* Logged out users are directed to the splash page for log in or sign up.
 
 ## 0b. Hosting on Heroku
 
@@ -15,7 +15,7 @@ Welcome to the riffraff wiki!
 * Users can add new riffs to the app
 * Users can look through all uploaded riffs to the app
 * Users can edit details of the riffs they have uploaded to the app
-* User can delete their riffs from the app
+* User can delete their owned riffs from the app
 
 ## 2. Comments
 * Users can create new comments on existing riffs when logged in
@@ -45,4 +45,4 @@ Welcome to the riffraff wiki!
 * Technologies used
 * Link to live site
 * Link to Wiki docs
-* Discussion of both challenges faced and the way the team solved them
+* Discussion of both challenges faced and the way they were solved
