@@ -1,26 +1,25 @@
 # Users
 
 * C: As a new user, I would like to be able to sign up for an account so that I can start adding my riffs to the community.
-* R: As a current user, I would like to be able to see the other members in the community so that I can go and check out their riffs
-* U: As a current user, I want to be able to update my username
+* R: As a current user, I would like to be able to see the other member's riff postings in the community so that I can check out their riffs
 
 # Riffs
 
 As a current user, logged-in user:
 
 * C: I want to be able to upload a new riff to the community so that I can get suggestions or feedback.
-* R: I want to be able to see all uploaded riffs, as well as all of a specific users riffs.
-* U: I want to be able to edit the details of an uploaded riff
-* D: I want to be able to delete a riff from the app
+* R: I want to be able to see all uploaded riffs.
+* U: I want to be able to edit the details of a riff I have uploaded.
+* D: I want to be able to delete a riff I uploaded from the app.
 
 # Comments
 
 As a current user, logged-in user:
 
 * C: I want to be able to add a comment to an uploaded riff to share my thoughts, or give suggestions for the author.
-* R: I want to be able to read all comments on any riff
-* U: I want to be able to edit any comment that I left on any riff
-* D: I want to be able to delete any comment that I left on a riff
+* R: I want to be able to read all comments on any riff.
+* U: I want to be able to edit any comment that I left on any riff.
+* D: I want to be able to delete any comment that I left on a riff.
 
 # Likes
 
