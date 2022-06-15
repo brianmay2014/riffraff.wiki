@@ -23,23 +23,23 @@ Welcome to the riffraff wiki!
 * Users can edit comments that they have submitted on riffs
 * Users can delete comments that they have submitted on riffs
 
-## 3. Likes
+## 3. Likes - Future feature
 * Users can like any riff
 * Users can clearly see if they have liked a riff or not
 * Users can remove a like from a riff
 
-## 4. Follows
+## 4. Follows - Future feature
 * Users can follow another user, and they will be added to their follow list
 * Users can see all their followers riffs in their feed
 * Users can remove people from their following list
 
-## 5. Bonus: Tags:
+## 5. Bonus: Tags:  - Future feature
 * Users can add tags to a riff when creating. They will act like hashtags on instagram, where the user can create any tag they want.
 * Users can see all the tags on existing riffs
 * Users can edit the tags on an existing riff
 * Users can delete tags from riffs
 
-## 7. Production README
+## 6. Production README
 * Brief explanation of what the app is, and what it does
 * How to start development environment
 * Technologies used
