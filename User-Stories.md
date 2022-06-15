@@ -21,7 +21,7 @@ As a current user, logged-in user:
 * U: I want to be able to edit any comment that I left on any riff.
 * D: I want to be able to delete any comment that I left on a riff.
 
-# Likes
+# Likes - Future feature
 
 As a current user, logged-in user:
 
@@ -29,7 +29,7 @@ As a current user, logged-in user:
 * R: I want to be able to see clearly which riffs I have liked, and have a section of just my liked riffs
 * D: I want to be able to remove a like from a riff that I previously marked as liked
 
-# Following & riff feed
+# Following & riff feed - Future feature
 
 As a current user, logged-in user:
 
@@ -37,7 +37,7 @@ As a current user, logged-in user:
 * R: I want to be able to see all riffs posted by users I am following
 * D: I want to be able to unfollow a user
 
-# Tags
+# Tags - Future feature
 
 As a current user, logged-in user:
 
